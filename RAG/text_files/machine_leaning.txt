@@ -1,0 +1,25 @@
+ What is Machine Learning (ML)?
+
+Machine Learning (ML) is a subset of Artificial Intelligence (AI) that focuses on enabling computer systems to learn and improve from experience or data without being explicitly programmed. This makes option a the correct answer.
+
+ML algorithms analyze patterns in data and use these patterns to make predictions or decisions. Unlike traditional programming, where explicit instructions are provided, ML models learn from data to perform tasks such as classification, regression, clustering, and more.
+
+Key Characteristics of Machine Learning
+
+Learning from Data: ML models improve their performance as they are exposed to more data.
+
+Adaptability: They dynamically adjust to new data and environments.
+
+Automation: ML automates decision-making processes, reducing the need for manual intervention.
+
+Applications of Machine Learning
+
+Image and Speech Recognition: Used in facial recognition systems and virtual assistants.
+
+Recommendation Systems: Platforms like Netflix and Amazon use ML to suggest content.
+
+Fraud Detection: Identifies anomalies in financial transactions.
+
+Autonomous Vehicles: Powers self-driving cars by interpreting sensor data.
+
+Machine Learning is a foundational technology driving advancements in AI, making it a critical tool in modern computing.
